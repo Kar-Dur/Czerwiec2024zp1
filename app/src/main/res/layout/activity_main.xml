@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:app="http://android.com"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="#F5F5DC"
+    android:padding="10dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Gra w kości. Autor 0000000000"
+        android:textSize="24sp"
+        android:textColor="#FFFFFF"
+        android:gravity="center"
+        android:background="#A52A2A"
+        android:padding="15dp" />
+
+    <Button
+        android:id="@+id/rzuc"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="#FF5722"
+        android:text="RZUĆ KOŚĆMI"
+        android:textColor="#FFFFFF"
+        app:cornerRadius="16dp"
+        android:layout_margin="20dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:background="#FFFFFF"
+        android:padding="5dp">
+
+        <ImageView
+            android:id="@+id/kosc1"
+            android:layout_width="0dp"
+            android:layout_height="65dp"
+            android:layout_weight="1"
+            android:src="@drawable/question"
+            android:scaleType="fitCenter" />
+
+        <ImageView
+            android:id="@+id/kosc2"
+            android:layout_width="0dp"
+            android:layout_height="65dp"
+            android:layout_weight="1"
+            android:src="@drawable/question"
+            android:scaleType="fitCenter" />
+
+        <ImageView
+            android:id="@+id/kosc3"
+            android:layout_width="0dp"
+            android:layout_height="65dp"
+            android:layout_weight="1"
+            android:src="@drawable/question"
+            android:scaleType="fitCenter" />
+
+        <ImageView
+            android:id="@+id/kosc4"
+            android:layout_width="0dp"
+            android:layout_height="65dp"
+            android:layout_weight="1"
+            android:src="@drawable/question"
+            android:scaleType="fitCenter" />
+
+        <ImageView
+            android:id="@+id/kosc5"
+            android:layout_width="0dp"
+            android:layout_height="65dp"
+            android:layout_weight="1"
+            android:src="@drawable/question"
+            android:scaleType="fitCenter" />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/wynikLosowania"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Wynik tego losowania: 0"
+        android:textSize="18sp"
+        android:gravity="center"
+        android:layout_marginTop="25dp" />
+
+    <TextView
+        android:id="@+id/wynikGry"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Wynik gry: 0"
+        android:textSize="18sp"
+        android:gravity="center"
+        android:layout_marginTop="15dp" />
+
+    <Button
+        android:id="@+id/reset"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="RESETUJ WYNIK"
+        android:textColor="#FFFFFF"
+        android:background="#FF5722"
+        app:cornerRadius="16dp"
+        android:layout_marginTop="20dp" />
+
+</LinearLayout>
